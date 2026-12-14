@@ -1,61 +1,74 @@
-PROPRIETARY ALL RIGHTS RESERVED LICENSE — NO LICENSE GRANTED
+PROPRIETARY TEMPORARY PERSONAL-USE-ONLY LICENSE (REVOCABLE)
 Copyright (c) 2026 Tzadikvtovlo (PushBox). All Rights Reserved.
 
-1. NO LICENSE OR PERMISSION GRANTED
-All rights, title, and interest in and to this repository, including its source code,
-compiled binaries, documentation, design, media, and all associated files ("Work"),
-are owned exclusively by the copyright owner (Tzadikvtovlo).
+1. PROHIBITION OF COPYING, CLONING, MODIFICATION, AND REDISTRIBUTION
+All rights, title, and interest in and to this repository, including its software,
+extensions, source code, compiled binaries, documentation, design, and assets
+("Work"), remain the exclusive property of the copyright owner (Tzadikvtovlo).
+No permission or license is granted to:
+- Copy, clone, duplicate, fork for redistribution, mirror, scrape, or reproduce
+  the Work or any part thereof;
+- Modify, edit, adapt, translate, reverse-engineer, decompile, disassemble, or
+  create derivative works from the Work, or use it for AI/ML training or evaluation;
+- Redistribute, republish, sublicense, sell, rent, lend, share, or publicly
+  deploy/host any copy in original or modified form.
 
-NO license, right, or permission of any kind — express or implied — is granted to any
-person or entity. Without explicit prior written authorization signed by the copyright
-owner, you are STRICTLY PROHIBITED from:
-- Using, running, executing, installing, or deploying the Work (including for private
-  or personal use);
-- Copying, cloning, downloading, mirroring, scraping, or reproducing the Work in whole
-  or in part;
-- Modifying, editing, adapting, translating, reverse-engineering, decompiling,
-  disassembling, or creating derivative works based on the Work;
-- Redistributing, republishing, sharing, sublicensing, selling, renting, lending, or
-  hosting the Work on any platform or repository;
-- Using the Work or any portion thereof for data mining, text mining, or training,
-  fine-tuning, or evaluating any AI or machine learning model.
+2. TEMPORARY AND REVOCABLE PRIVATE PERSONAL USE ONLY ("AS-IS")
+Subject strictly to these terms, end users are granted only a limited,
+non-exclusive, non-transferable, non-commercial, TEMPORARY, and REVOCABLE
+permission to use the software/extension solely for their own private, personal
+use, strictly in its current existing form ("AS-IS"), with no right to modify or
+adapt it. Any commercial, business, organizational, or public use is strictly
+prohibited without explicit prior written authorization signed by the copyright owner.
 
-2. REVOCATION OF ANY PRIOR LICENSE
-This license supersedes and revokes any prior license, temporary permission, or
-personal-use notice that may have previously applied to this repository. No prior
-permission survives, and no vested rights are granted.
+3. RIGHT TO REVOKE OR PROHIBIT USE AT ANY TIME (INCLUDING EXISTING COPIES)
+This temporary personal-use permission is NOT permanent, confers NO vested or
+irrevocable rights, and remains valid ONLY for as long as the copyright owner has
+not changed, restricted, or revoked this license.
+The copyright owner reserves the sole, absolute, and unrestricted right to change
+the status of this repository, restrict, or completely REVOKE this permission and
+prohibit all use at any time, for any reason or no reason, without prior notice.
+Upon any change, restriction, or revocation by the copyright owner, all permission
+terminates immediately — including with respect to copies previously downloaded,
+installed, or retained — and all use of the Work must cease immediately.
 
-3. DISCLAIMER
-THIS WORK IS PROVIDED WITH NO WARRANTY OR SUPPORT OF ANY KIND. IN NO EVENT SHALL THE
-COPYRIGHT OWNER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING OUT OF
-OR IN CONNECTION WITH THIS WORK.
+4. DISCLAIMER OF WARRANTY
+THIS WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OR SUPPORT OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT OWNER BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE USE OF THIS WORK.
 
 ================================================================================
 
-רישיון קנייני סגור — כל הזכויות שמורות (ללא מתן רשות שימוש כלל)
+רישיון שימוש פרטי זמני בלבד — ניתן לביטול בכל עת (כל הזכויות שמורות)
 זכויות יוצרים (c) 2026 Tzadikvtovlo (PushBox). כל הזכויות שמורות.
 
-1. אי-מתן רישיון או רשות שימוש מכל סוג שהוא
-כל הזכויות, הבעלות והקניין הרוחני במאגר זה, לרבות קוד המקור, קבצי ההרצה,
-התיעוד, העיצוב וכל יתר הקבצים ("היצירה"), שייכים באופן בלעדי לבעל הזכויות
-(Tzadikvtovlo).
+1. איסור על שכפול, העתקה, שינוי והפצה
+כל הזכויות, הבעלות והקניין הרוחני במאגר זה, לרבות התוכנה, התוסף, קוד המקור,
+קבצי ההרצה, התיעוד והעיצוב ("היצירה"), שייכים באופן בלעדי לבעל הזכויות
+(Tzadikvtovlo). אין רשות או רישיון ל:
+- לשכפל, להעתיק, לשבט (Clone), לצלם, לגרד (Scraping) או להפיק עותקים של
+  היצירה, כולה או חלקה;
+- לשנות, לערוך, להתאים, לתרגם, לבצע הנדסה לאחור, לפרק (Decompile), ליצור
+  יצירות נגזרות או להשתמש ביצירה לאימון או הערכה של מודלי AI/ML;
+- להפיץ, לפרסם מחדש, להעניק רישיון משנה, למכור, להשכיר, לשתף או לארח
+  עותק של היצירה (בצורתה המקורית או לאחר שינוי) בכל פלטפורמה.
 
-לא ניתנים בזאת כל רישיון, זכות או רשות שימוש מכל סוג שהוא — לא במפורש ולא
-במשתמע. ללא אישור מפורש מראש ובכתב החתום על ידי בעל הזכויות, חל איסור מוחלט על:
-- שימוש, הרצה, הפעלה, התקנה או הטמעה של היצירה (לרבות לצורך אישי או פרטי);
-- העתקה, שכפול, שיבוט (Clone), הורדה, יצירת מראה (Mirror) או גירוד (Scraping)
-  של היצירה, כולה או חלקה;
-- שינוי, עריכה, התאמה, תרגום, הנדסה לאחור, פירוק (Decompile) או יצירת יצירות
-  נגזרות מהיצירה;
-- הפצה, פרסום מחדש, שיתוף, מתן רישיון משנה, מכירה, השכרה או אירוח של היצירה
-  בכל פלטפורמה או מאגר;
-- שימוש ביצירה או בחלק ממנה לכריית מידע או לאימון, כוונון או הערכה של מודלי
-  בינה מלאכותית ולמידת מכונה (AI/ML).
+2. שימוש פרטי זמני בלבד במצב הקיים ("As-Is")
+בכפוף לתנאים אלה בלבד, ניתנת למשתמש הקצה הרשאה מוגבלת, אישית, פרטית,
+לא-מסחרית, בלתי-עבירה, זמנית והפיכה בלבד לשימוש ביצירה אך ורק לצרכיו
+הפרטיים והאישיים, במצבה הקיים כפי שהיא ("As-Is"), ללא כל זכות לשנותה או
+להתאימה. כל שימוש מסחרי, עסקי, ארגוני או ציבורי אסור בהחלט ללא אישור מפורש
+מראש ובכתב החתום על ידי בעל הזכויות.
 
-2. ביטול כל הרשאה קודמת
-רישיון זה מבטל ומחליף כל רישיון קודם, הרשאה זמנית או הודעת שימוש אישי שפורסמו
-בעבר במאגר זה. אין תוקף לכל הרשאה קודמת ואין בהם כדי להקנות זכות כלשהי.
+3. זכות לשינוי וביטול מוחלט בכל עת (לרבות עותקים שכבר הורדו)
+הרשאת שימוש פרטי זו הינה זמנית בלבד, אינה מקנה כל זכות קבועה או בלתי-חוזרת,
+ותקפה אך ורק כל עוד בעל הזכויות לא שינה, הגביל או ביטל רישיון זה.
+בעל הזכויות שומר לעצמו את הזכות הבלעדית והמוחלטת לשנות בכל עת את סטטוס
+הפרויקט, להגבילו או לבטל כליל את הרשות ולאסור כל שימוש בו — מכל סיבה שהיא
+וללא צורך בהודעה מוקדמת. מרגע שבעל הזכויות יבטל, יגביל או ישנה רישיון זה
+לאיסור שימוש — תפוג ההרשאה לאלתר, גם ביחס לעותקים שכבר הורדו או הותקנו
+בעבר, ועל כל משתמש לחדול מיד מכל שימוש ביצירה.
 
-3. העדר אחריות
-היצירה אינה מלווה באחריות או בתמיכה מכל סוג שהוא, ובעל הזכויות לא יישא בכל
-אחריות לנזק ישיר או עקיף מכל סוג שהוא.
+4. העדר אחריות
+היצירה מסופקת כפי שהיא ("As-Is") ללא כל אחריות או תמיכה מכל סוג שהוא, ובעל
+הזכויות לא יישא בכל אחריות לנזק ישיר או עקיף מכל סוג שהוא.
